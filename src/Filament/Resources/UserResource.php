@@ -318,7 +318,9 @@ class UserResource extends Resource
                         'password' => Hash::make($newPassword),
                     ]);
 
-                    $record->notify(new NewCredentials([
+                    $newCredentialsClass = config('filament-users.notifications.new_credentials') ?? NewCredentials::class;
+
+                    $record->notify(new $newCredentialsClass([
                         'name' => $record->name,
                         'password' => $newPassword,
                     ]));

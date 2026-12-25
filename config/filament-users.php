@@ -3,6 +3,7 @@
 use App\Models\User;
 use Filament\Pages\Enums\SubNavigationPosition;
 use Panservice\FilamentUsers\Filament\Resources\UserResource;
+use Panservice\FilamentUsers\Notifications\NewCredentials;
 
 return [
     'resource' => [
@@ -30,5 +31,9 @@ return [
         'logo' => null,
         'footer_text' => null,
         'layout' => 'filament-users::layouts.email',
+    ],
+    'notifications' => [
+        // must extend Panservice\FilamentUsers\Notifications\NewCredentials
+        'new_credentials' => NewCredentials::class,
     ],
 ];

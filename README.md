@@ -66,6 +66,10 @@ return [
         'footer_text' => null,
         'layout' => 'filament-users::layouts.email',
     ],
+    'notifications' => [
+        // must extend \Panservice\FilamentUsers\Notifications\NewCredentials
+        'new_credentials' => \Panservice\FilamentUsers\Notifications\NewCredentials::class,
+    ],
 ];
 ```
 
