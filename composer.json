@@ -63,6 +63,16 @@
         "format": "vendor/bin/pint"
     },
     "config": {
+        "policy": {
+            "advisories": {
+                "ignore-id": {
+                    "PKSA-fzw3-cjhk-3239": {
+                        "on-audit": false,
+                        "reason": "openspout 4.x is required by filament/actions and will not be fixed; it only affects reading XLSX/ODS files, which this package does not do. Remove once Filament allows openspout 5."
+                    }
+                }
+            }
+        },
         "sort-packages": true,
         "allow-plugins": {
             "pestphp/pest-plugin": true,
