@@ -2,6 +2,18 @@
 
 All notable changes to `filament-users` will be documented in this file.
 
+## v2.6.1 - 2026-12-25
+
+### What's Changed
+
+ci: fix the test matrix
+
+- drop Laravel 11, blocked by Composer because of security advisories
+- allow Pest 4, required to install the dev dependencies with Laravel 13
+- install the Filament version declared by each job
+
+**Full Changelog**: https://github.com/panservicesas/filament-users/compare/v2.6.0...v2.6.1
+
 ## v2.6.0 - 2026-12-25
 
 ### What's Changed
