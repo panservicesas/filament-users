@@ -2,6 +2,16 @@
 
 All notable changes to `filament-users` will be documented in this file.
 
+## v2.6.0 - 2026-12-25
+
+### What's Changed
+
+feat: make the new credentials notification configurable
+The class sent by the "new password" action is read from
+filament-users.notifications.new_credentials and falls back to NewCredentials.
+
+**Full Changelog**: https://github.com/panservicesas/filament-users/compare/v2.5.3...v2.6.0
+
 ## v2.5.3 - 2026-10-28
 
 ### What's Changed
@@ -26,7 +36,7 @@ All notable changes to `filament-users` will be documented in this file.
 ### What's Changed
 
 * Added support to Laravel 13
-* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/panservicesas/filament-users/pull/15
+* Bump actions/checkout from 6 to 7 by @dependabot\[bot\] in https://github.com/panservicesas/filament-users/pull/15
 
 **Full Changelog**: https://github.com/panservicesas/filament-users/compare/v2.5.0...v2.5.1
 
@@ -36,8 +46,8 @@ All notable changes to `filament-users` will be documented in this file.
 
 * Added generateRandomPassword utils
 * Updated password generation for actions and live button
-* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot[bot] in https://github.com/panservicesas/filament-users/pull/14
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/panservicesas/filament-users/pull/12
+* Bump dependabot/fetch-metadata from 2.5.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/panservicesas/filament-users/pull/14
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/panservicesas/filament-users/pull/12
 
 **Full Changelog**: https://github.com/panservicesas/filament-users/compare/v2.4.0...v2.5.0
 
@@ -72,7 +82,7 @@ All notable changes to `filament-users` will be documented in this file.
 ### What's Changed
 
 * Added missing migration for filament authentication plugin
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/panservicesas/filament-users/pull/11
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/panservicesas/filament-users/pull/11
 
 **Full Changelog**: https://github.com/panservicesas/filament-users/compare/v2.1.0...v2.1.1
 
@@ -80,8 +90,8 @@ All notable changes to `filament-users` will be documented in this file.
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/panservicesas/filament-users/pull/10
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/panservicesas/filament-users/pull/9
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/panservicesas/filament-users/pull/10
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/panservicesas/filament-users/pull/9
 
 **Full Changelog**: https://github.com/panservicesas/filament-users/compare/v1.7.3...v1.7.4
 
@@ -162,7 +172,7 @@ All notable changes to `filament-users` will be documented in this file.
 
 ### What's Changed
 
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/panservicesas/filament-users/pull/8
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/panservicesas/filament-users/pull/8
 
 **Full Changelog**: https://github.com/panservicesas/filament-users/compare/v1.7.2...v1.7.3
 
